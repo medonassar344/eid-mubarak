@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيد أضحى مبارك 🌙</title>
+    <meta name="description" content="تهنئة عيد الأضحى المبارك - كل عام وأنتم بخير">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800;900&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader / Intro -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-moon">
+                <div class="crescent-preloader"></div>
+            </div>
+            <div class="preloader-text">بسم الله الرحمن الرحيم</div>
+            <div class="preloader-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particles Canvas -->
+    <canvas id="particles-canvas"></canvas>
+    
+    <!-- Fireworks Canvas -->
+    <canvas id="fireworks-canvas"></canvas>
+
+    <!-- Geometric Pattern Overlay -->
+    <div id="geometric-overlay"></div>
+
+    <!-- Floating Lanterns -->
+    <div id="lanterns-container">
+        <div class="lantern lantern-1">
+            <div class="lantern-rope"></div>
+            <div class="lantern-body">
+                <div class="lantern-top"></div>
+                <div class="lantern-middle">
+                    <div class="lantern-glow"></div>
+                </div>
+                <div class="lantern-bottom"></div>
+            </div>
+        </div>
+        <div class="lantern lantern-2">
+            <div class="lantern-rope"></div>
+            <div class="lantern-body">
+                <div class="lantern-top"></div>
+                <div class="lantern-middle">
+                    <div class="lantern-glow"></div>
+                </div>
+                <div class="lantern-bottom"></div>
+            </div>
+        </div>
+        <div class="lantern lantern-3">
+            <div class="lantern-rope"></div>
+            <div class="lantern-body">
+                <div class="lantern-top"></div>
+                <div class="lantern-middle">
+                    <div class="lantern-glow"></div>
+                </div>
+                <div class="lantern-bottom"></div>
+            </div>
+        </div>
+        <div class="lantern lantern-4">
+            <div class="lantern-rope"></div>
+            <div class="lantern-body">
+                <div class="lantern-top"></div>
+                <div class="lantern-middle">
+                    <div class="lantern-glow"></div>
+                </div>
+                <div class="lantern-bottom"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stars -->
+    <div id="stars-container"></div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        <!-- Section 1: Grand Entrance -->
+        <section id="section-hero" class="section">
+            <div class="hero-content">
+                <div class="moon-container">
+                    <div class="moon">
+                        <div class="crescent"></div>
+                        <div class="moon-glow"></div>
+                    </div>
+                    <div class="moon-rays"></div>
+                </div>
+                
+                <h1 class="main-title">
+                    <span class="title-line title-line-1">عيد</span>
+                    <span class="title-line title-line-2">أضحى</span>
+                    <span class="title-line title-line-3">مبارك</span>
+                </h1>
+
+                <div class="decorative-line">
+                    <span class="line-left"></span>
+                    <span class="line-star">✦</span>
+                    <span class="line-right"></span>
+                </div>
+
+                <p class="hero-subtitle typewriter" data-text="كل عام وأنتم بخير"></p>
+                
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow"></div>
+                    <span>اكتشف المزيد</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Quran Verse -->
+        <section id="section-verse" class="section">
+            <div class="verse-container reveal-section">
+                <div class="verse-ornament ornament-top">❁</div>
+                <div class="verse-frame">
+                    <blockquote class="quran-verse">
+                        <p class="verse-text">﴿ إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۝ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۝ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ ﴾</p>
+                        <cite class="verse-citation">سورة الكوثر</cite>
+                    </blockquote>
+                </div>
+                <div class="verse-ornament ornament-bottom">❁</div>
+            </div>
+        </section>
+
+        <!-- Section 3: Family Message -->
+        <section id="section-message" class="section">
+            <div class="message-container reveal-section">
+                <div class="message-header">
+                    <div class="message-icon">💌</div>
+                    <h2 class="message-title">رسالة من القلب</h2>
+                </div>
+                
+                <div class="message-card">
+                    <div class="card-decoration card-dec-tl">✿</div>
+                    <div class="card-decoration card-dec-tr">✿</div>
+                    <div class="card-decoration card-dec-bl">✿</div>
+                    <div class="card-decoration card-dec-br">✿</div>
+                    
+                    <div class="message-body">
+                        <p class="message-line" data-delay="0">يا أغلى عيلة في الدنيا 🤍</p>
+                        <p class="message-line" data-delay="200">كل سنة وانتو طيبين وبخير وسعادة</p>
+                        <p class="message-line" data-delay="400">ربنا يجمعنا دايماً على خير</p>
+                        <p class="message-line" data-delay="600">ويحفظكم من كل شر</p>
+                        <p class="message-line" data-delay="800">ويبارك في كل لحظة بنقضيها مع بعض</p>
+                        <p class="message-line" data-delay="1000">عيد أضحى مبارك عليكم</p>
+                        <p class="message-line" data-delay="1200">وأعاده الله علينا وعليكم</p>
+                        <p class="message-line" data-delay="1400">بالخير واليُمن والبركات 🌙✨</p>
+                    </div>
+                    
+                    <div class="message-signature">
+                        <span class="signature-heart">❤️</span>
+                        <span class="signature-text">بحبكم أوي</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Wishes Cards -->
+        <section id="section-wishes" class="section">
+            <div class="wishes-container reveal-section">
+                <h2 class="wishes-title">دعوات العيد</h2>
+                <div class="wishes-grid">
+                    <div class="wish-card" data-delay="0">
+                        <div class="wish-icon">🕌</div>
+                        <p>تقبل الله منا ومنكم صالح الأعمال</p>
+                    </div>
+                    <div class="wish-card" data-delay="150">
+                        <div class="wish-icon">🤲</div>
+                        <p>اللهم اجعل أيامنا كلها أعياد وأفراح</p>
+                    </div>
+                    <div class="wish-card" data-delay="300">
+                        <div class="wish-icon">🌟</div>
+                        <p>ربنا يديم علينا نعمة الاجتماع والمحبة</p>
+                    </div>
+                    <div class="wish-card" data-delay="450">
+                        <div class="wish-icon">🐑</div>
+                        <p>كل عام وعيلتنا بألف خير وصحة وسلامة</p>
+                    </div>
+                    <div class="wish-card" data-delay="600">
+                        <div class="wish-icon">🌙</div>
+                        <p>أعاده الله علينا أعواماً عديدة وأزمنة مديدة</p>
+                    </div>
+                    <div class="wish-card" data-delay="750">
+                        <div class="wish-icon">💫</div>
+                        <p>اللهم اجمع شملنا ولا تفرقنا أبداً</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Finale -->
+        <section id="section-finale" class="section">
+            <div class="finale-container reveal-section">
+                <div class="finale-mosque">
+                    <svg viewBox="0 0 800 400" class="mosque-svg">
+                        <!-- Mosque Silhouette -->
+                        <defs>
+                            <linearGradient id="mosqueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:#d4af37;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#8B6914;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Main Dome -->
+                        <path d="M300,200 Q400,50 500,200" fill="none" stroke="url(#mosqueGrad)" stroke-width="3" class="mosque-path"/>
+                        <!-- Left Minaret -->
+                        <rect x="220" y="120" width="20" height="180" fill="url(#mosqueGrad)" class="mosque-element" style="--delay:0.2s" rx="2"/>
+                        <path d="M215,120 Q230,90 245,120" fill="url(#mosqueGrad)" class="mosque-element" style="--delay:0.3s"/>
+                        <circle cx="230" cy="88" r="5" fill="#d4af37" class="mosque-element" style="--delay:0.4s"/>
+                        <!-- Right Minaret -->
+                        <rect x="560" y="120" width="20" height="180" fill="url(#mosqueGrad)" class="mosque-element" style="--delay:0.2s" rx="2"/>
+                        <path d="M555,120 Q570,90 585,120" fill="url(#mosqueGrad)" class="mosque-element" style="--delay:0.3s"/>
+                        <circle cx="570" cy="88" r="5" fill="#d4af37" class="mosque-element" style="--delay:0.4s"/>
+                        <!-- Main Body -->
+                        <rect x="250" y="200" width="300" height="100" fill="url(#mosqueGrad)" class="mosque-element" style="--delay:0.1s" rx="3"/>
+                        <!-- Door -->
+                        <path d="M370,300 L370,240 Q400,210 430,240 L430,300" fill="none" stroke="#1a0a2e" stroke-width="3" class="mosque-element" style="--delay:0.5s"/>
+                        <!-- Windows -->
+                        <circle cx="320" cy="250" r="12" fill="none" stroke="#1a0a2e" stroke-width="2" class="mosque-element" style="--delay:0.6s"/>
+                        <circle cx="480" cy="250" r="12" fill="none" stroke="#1a0a2e" stroke-width="2" class="mosque-element" style="--delay:0.6s"/>
+                        <!-- Crescent on dome -->
+                        <path d="M395,65 A15,15 0 1,1 405,65 A10,10 0 1,0 395,65" fill="#d4af37" class="mosque-element crescent-top" style="--delay:0.7s"/>
+                    </svg>
+                </div>
+                
+                <div class="finale-text">
+                    <h2 class="finale-title">
+                        <span>عيدكم مبارك</span>
+                        <span class="finale-emoji">🎉</span>
+                    </h2>
+                    <p class="finale-sub">وكل عام وانتو بخير يا أحلى عيلة في الدنيا</p>
+                </div>
+                
+                <div class="confetti-trigger" id="confettiTrigger">
+                    <button class="celebration-btn" id="celebrateBtn">
+                        <span class="btn-text">🎊 اضغط للاحتفال 🎊</span>
+                        <span class="btn-glow"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Audio toggle -->
+    <button id="audioToggle" class="audio-btn" title="تشغيل/إيقاف الصوت">
+        <span class="audio-icon">🔇</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
